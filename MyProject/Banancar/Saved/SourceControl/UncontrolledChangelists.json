@@ -1,0 +1,19 @@
+{
+	"version": 1,
+	"changelists": [
+		{
+			"guid": "00000000000000000000000000000000",
+			"description": "Default Uncontrolled Changelist",
+			"files": [
+				"C:/Users/dbga_067/Desktop/MyProject/Banancar/Content/__ExternalActors__/VehicleTemplate/Maps/VehicleExampleMap/C/76/YJP85A4P2ZE6QYF4TIS7MO.uasset",
+				"C:/Users/dbga_067/Desktop/MyProject/Banancar/Content/__ExternalActors__/VehicleTemplate/Maps/VehicleExampleMap/9/GV/QI5OZNXYM5NCI74Q3NXDG8.uasset",
+				"C:/Users/dbga_067/Desktop/MyProject/Banancar/Content/__ExternalActors__/VehicleTemplate/Maps/VehicleExampleMap/C/NM/FMFO95I0HQWV8764TLJL52.uasset",
+				"C:/Users/dbga_067/Desktop/MyProject/Banancar/Content/__ExternalActors__/VehicleTemplate/Maps/VehicleExampleMap/6/NS/XDEMZR3GZZYPQZD2PIXYV4.uasset",
+				"C:/Users/dbga_067/Desktop/MyProject/Banancar/Content/__ExternalActors__/VehicleTemplate/Maps/VehicleExampleMap/7/ZT/2UTO5P4E6OGAWUWZESUQ33.uasset",
+				"C:/Users/dbga_067/Desktop/MyProject/Banancar/Content/__ExternalActors__/VehicleTemplate/Maps/VehicleExampleMap/A/7N/R6UTXE8R93136BLPONBUDV.uasset",
+				"C:/Users/dbga_067/Desktop/MyProject/Banancar/Content/VehicleTemplate/Maps/VehicleExampleMap.umap",
+				"C:/Users/dbga_067/Desktop/MyProject/Banancar/Content/CheckPoint.uasset"
+			]
+		}
+	]
+}
